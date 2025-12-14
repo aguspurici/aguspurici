@@ -27,7 +27,3 @@
 </div>
 
 ---
-
-### My Stats:
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=aguspurici&show_icons=true)  
