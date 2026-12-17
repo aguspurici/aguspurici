@@ -1,14 +1,19 @@
 <div align="center">
 
-# Hi there! 👋 I'm Agustín Purici
+# Hi, I'm Agustín Purici 👋
 
-### Full Stack Developer | React · TypeScript · Python · FastAPI
+### Full Stack Developer | React · TypeScript · Python
 
-📍 Córdoba, Argentina 🇦🇷
+📍 Córdoba, Argentina
 
-I build modern web applications, management systems, and AI-powered tools.
+I build web applications, management systems, and AI-powered tools.
 
-I'm passionate about solving real-world problems through software development, constantly learning new technologies and improving my skills.
+My main focus is **Full Stack Development**, working with React, TypeScript, Python, and FastAPI. I'm also expanding my experience in **LLM integration and AI agents**.
+
+**Open to Junior Full Stack, Frontend, Backend, and AI-related opportunities.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agustin-purici-059953244/)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aguspurici)
 
 </div>
 
@@ -16,43 +21,42 @@ I'm passionate about solving real-world problems through software development, c
 
 ## 👨‍💻 About Me
 
-- 💻 Full Stack Developer focused on building functional and scalable web applications.
-- 🤖 Currently exploring **Artificial Intelligence, LLMs, and AI Agents**.
-- 🚀 Experienced in developing websites, dashboards, and management systems.
-- 📚 Continuously improving my skills in software development.
-- 🔎 Open to **Junior Full Stack, Frontend, Backend, and AI-related opportunities**.
-- ⚽ Outside coding, I enjoy going to the gym and playing football.
+I'm a Full Stack Developer based in Córdoba, Argentina, with experience building responsive websites, administrative dashboards, and applications connected to databases and APIs.
+
+My work includes frontend development, backend services, data management, and integrating different technologies into complete applications.
+
+Recently, I've been exploring AI development by building agents that use language models and custom tools to interact with real application data.
+
+I'm interested in opportunities where I can contribute to real projects, collaborate with other developers, and continue growing professionally.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+**Frontend**
 
-### Backend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Backend**
 
-### Tools & AI
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
-**AI:** LLM integration · Function Calling · AI Agents · OpenRouter
+**Databases & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**AI Development**
+
+`LLM Integration` · `Function Calling` · `AI Agents` · `OpenRouter`
 
 ---
 
@@ -60,44 +64,58 @@ I'm passionate about solving real-world problems through software development, c
 
 ### 🤖 [Nexo — AI Inventory Agent](https://github.com/aguspurici/nexo-ai-inventory)
 
-AI-powered inventory management application built with React, TypeScript, Python, FastAPI, and MongoDB.
+**Full Stack application with an AI-powered inventory assistant.**
 
-- Natural language inventory queries.
-- LLM integration through function calling.
-- Product creation, updates, and deletion.
-- Human-in-the-loop confirmation for write operations.
-- Responsive inventory dashboard.
+Built an inventory management system that connects a language model with custom Python tools and a MongoDB database.
 
-**Tech:** React · TypeScript · Python · FastAPI · MongoDB · DeepSeek
+**Key features:**
+- Natural language queries to retrieve inventory information.
+- Custom function calling for product management.
+- Human-in-the-loop confirmation before database modifications.
+- Backend validation and operation restrictions.
+- Responsive React dashboard with inventory statistics.
 
-### 📚 Book Management System
+**Stack:** React · TypeScript · Python · FastAPI · MongoDB · DeepSeek
 
-Full Stack application for managing a book catalog with authentication and CRUD operations.
+**Status:** Functional local MVP.
 
-**Tech:** React · TypeScript · FastAPI · PostgreSQL
+[View Repository →](https://github.com/aguspurici/nexo-ai-inventory)
 
-### 🔐 SMP Alarmas
+---
 
-Responsive corporate website for a security company.
+### 💻 [Personal Portfolio](https://github.com/aguspurici/mi-portafolio)
 
-**Tech:** React · TypeScript · CSS
+**Responsive developer portfolio built with Next.js.**
+
+Developed a personal website to present my projects, technical skills, and professional experience.
+
+**Key features:**
+- Responsive interface with modern UI components.
+- Spanish and English language support.
+- Dark and light themes.
+- Reusable components and organized project structure.
+- SEO metadata and contact options.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS
+
+[View Repository →](https://github.com/aguspurici/mi-portafolio)
+
+---
+
+## 📚 Currently Exploring
+
+- Building AI agents with Python and FastAPI.
+- Integrating LLMs with custom tools and backend services.
+- Improving application architecture, testing, and security.
 
 ---
 
 ## 📫 Let's Connect
 
-I'm always interested in learning, collaborating, and exploring new opportunities.
+I'm open to collaborating on projects and exploring software development opportunities.
 
-💼 **LinkedIn:** [Agustín Purici](https://www.linkedin.com/in/agustin-purici-059953244/)
+**LinkedIn:** [linkedin.com/in/agustin-purici-059953244](https://www.linkedin.com/in/agustin-purici-059953244/)
 
-💻 **GitHub:** [aguspurici](https://github.com/aguspurici)
-
-🌐 **Portfolio repository:** [mi-portafolio](https://github.com/aguspurici/mi-portafolio)
-
----
-
-<div align="center">
-
-*Always learning. Always building.*
+**GitHub:** [github.com/aguspurici](https://github.com/aguspurici)
 
 </div>
